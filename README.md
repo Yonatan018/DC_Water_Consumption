@@ -44,6 +44,12 @@ Please refer to the [contributing guidelines](CONTRIBUTING.md) for more details.
 
 OpenDC is distributed under the MIT license. See [LICENSE.txt](/LICENSE.txt).
 
+Run the model using the file:
+`
+opendc run experiment.json -o output
+`
+
+
 # Focus on Files
 ## experiment.json -> calibration of opendc
 ## generate_year_trace.py -> generates yearly/hourly simulation opendc
