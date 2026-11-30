@@ -44,7 +44,7 @@ Please refer to the [contributing guidelines](CONTRIBUTING.md) for more details.
 
 OpenDC is distributed under the MIT license. See [LICENSE.txt](/LICENSE.txt).
 
-Run the model using the file:
+Run the model using the code:
 `
 opendc run experiment.json -o output
 `
