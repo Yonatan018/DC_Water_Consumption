@@ -43,3 +43,11 @@ Please refer to the [contributing guidelines](CONTRIBUTING.md) for more details.
 ## License
 
 OpenDC is distributed under the MIT license. See [LICENSE.txt](/LICENSE.txt).
+
+# Focus on Files
+## experiment.json -> calibration of opendc
+## generate_year_trace.py -> generates yearly/hourly simulation opendc
+## water_pipeline.py -> model
+## test_water_pipeline.py -> test model
+## 
+
