@@ -6,3 +6,17 @@ venv/
 output/
 outputs/
 traces/
+
+# Gradle caches and generated build output
+.gradle/
+**/.gradle/
+**/build/
+
+# Local IDE files
+.idea/
+*.iml
+
+# Python test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
