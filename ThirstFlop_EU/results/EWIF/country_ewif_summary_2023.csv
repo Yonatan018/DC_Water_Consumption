@@ -1,0 +1,15 @@
+country,year,total_generation_twh,mapped_generation_twh,generation_coverage_pct,ewif_l_per_kwh,mix_boundary,coefficient_set
+Austria,2023,70.98,70.98,100.0,10.011194702733166,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Belgium,2023,82.13,82.13,100.0,1.4858395227079022,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Bulgaria,2023,40.08,40.08,100.0,2.913375748502994,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Finland,2023,81.52,81.52,100.0,4.519390333660452,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+France,2023,518.75,518.75,100.0,3.6541729156626506,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Germany,2023,506.72,506.72,100.0,1.4748815914114302,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Ireland,2023,31.54,31.54,100.0,1.1319689283449588,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Italy,2023,261.55,261.55,100.0,3.4647015866947046,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Netherlands,2023,119.96,119.96000000000001,100.00000000000003,0.7449549849949985,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Luxembourg,2023,1.443,1.443,100.0,1.5119750519750519,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Poland,2023,165.52,165.51999999999998,99.99999999999997,1.3578727646205897,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Portugal,2023,46.14,46.14,100.0,4.846172518422193,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Spain,2023,279.11,279.11,100.0,2.4092078392031815,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients
+Sweden,2023,166.05,166.04999999999998,99.99999999999997,7.641217103282143,domestic production mix; net imports excluded,project-selected ThirstyFLOPS-based coefficients

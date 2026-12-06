@@ -1,0 +1,34 @@
+{
+    "clusters": [
+        {
+            "name": "C01",
+            "hosts": [
+                {
+                    "name": "H01",
+                    "count": 150,
+                    "cpu": {
+                        "coreCount": 16,
+                        "coreSpeed": "2.1 GHz"
+                    },
+                    "memory": {
+                        "size": "100000 MiB"
+                    },
+                    "cpuPowerModel": {
+                        "type": "linear",
+                        "idlePower": "32 Watts",
+                        "maxPower": "180 Watts"
+                    }
+                }
+            ],
+            "powerSource": {
+                "carbon": {
+                    "type": "trace",
+                    "source": {
+                        "type": "named",
+                        "name": "carbon_traces/NL_2021-2024.parquet"
+                    }
+                }
+            }
+        }
+    ]
+}

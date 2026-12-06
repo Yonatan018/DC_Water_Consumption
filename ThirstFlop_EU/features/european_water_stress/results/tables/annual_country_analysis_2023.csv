@@ -1,0 +1,10 @@
+city,country,year,annual_wei_2023_pct,annual_observation_status,annual_wei_context,peak_seasonal_wei_2023_pct,peak_quarter,peak_seasonal_wei_context,IT_energy_full_year_kwh,direct_water_supported_annual_l,indirect_water_full_year_l,indirect_water_supported_hours_annual_l,total_water_supported_hours_annual_l,direct_wue_coverage_annual_pct,PUE,EWIF_l_per_kwh
+Amsterdam,Netherlands,2023,2.75,Reported,Below 20% reference level,4.1,Q3,Below 20% reference level,10060.75,14872.964685868217,10417.7802734375,10287.8310546875,25160.795862268402,98.67579908675799,1.39,0.744955
+Brussels,Belgium,2023,3.42,Reported,Below 20% reference level,5.3,Q3,Below 20% reference level,10060.75,14629.778290009468,17190.962890625,16646.7109375,31276.48916540143,96.60958904109589,1.15,1.48584
+Dublin,Ireland,2023,0.99,Reported,Below 20% reference level,1.3,Q2,Below 20% reference level,10060.75,14718.165364070515,13438.37890625,13275.845703125,27994.011126204114,98.75570776255708,1.18,1.131969
+Frankfurt,Germany,2023,3.35,Reported,Below 20% reference level,4.1,Q3,Below 20% reference level,10060.75,14141.214767709687,20625.40234375,19356.7109375,33497.92618419262,93.52739726027397,1.39,1.474882
+Helsinki,Finland,2023,0.5,Reported,Below 20% reference level,0.8,Q1,Below 20% reference level,10060.75,10529.058228374703,53198.0859375,38185.984375,48715.041209579686,71.16438356164385,1.17,4.51939
+Milan,Italy,2023,10.02,Reported,Below 20% reference level,27.2,Q3,Water scarcity signal (>20%),10060.75,14869.450659705552,50891.953125,49308.60546875,64178.05765910283,96.64383561643835,1.46,3.464702
+Paris,France,2023,3.19,Estimated,Below 20% reference level,9.0,Q3,Below 20% reference level,10060.75,14848.24321863593,56983.76171875,55585.6875,70433.92794773521,97.32876712328768,1.55,3.654173
+Sofia,Bulgaria,2023,0.85,Reported,Below 20% reference level,2.3,Q3,Below 20% reference level,10060.75,13280.124098022716,42793.69140625,37933.578125,51213.699682672755,88.07077625570776,1.46,2.913376
+Vienna,Austria,2023,1.71,Reported,Below 20% reference level,2.8,Q1,Below 20% reference level,10060.75,13926.213613332347,151080.1875,139744.296875,153670.51089745865,92.04337899543378,1.5,10.011195

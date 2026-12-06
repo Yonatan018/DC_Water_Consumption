@@ -1,0 +1,10 @@
+city,country,annual_wei_2023_pct,annual_observation_status,peak_quarter,peak_seasonal_wei_2023_pct,peak_seasonal_wei_context,interval_count,direct_wue_valid_hours,direct_wue_coverage_quarter_pct,direct_water_supported_quarter_l,indirect_water_full_quarter_l,total_water_supported_hours_quarter_l
+Amsterdam,Netherlands,2.75,Reported,Q3,4.1,Below 20% reference level,2208,2208,100.0,4122.646032059066,2646.753764,6769.399799430244
+Brussels,Belgium,3.42,Reported,Q3,5.3,Below 20% reference level,2208,2208,100.0,4121.30700141036,4367.556904,8488.863876639243
+Dublin,Ireland,0.99,Reported,Q2,1.3,Below 20% reference level,2184,2184,100.0,3833.5929638167786,3391.710126,7225.3030661364955
+Frankfurt,Germany,3.35,Reported,Q3,4.1,Below 20% reference level,2208,2208,100.0,4128.973961880445,5240.114453,9369.08845536971
+Helsinki,Finland,0.5,Reported,Q1,0.8,Below 20% reference level,2160,848,39.25925925925926,1244.9733406979665,13010.106205,6446.5813104588615
+Milan,Italy,10.02,Reported,Q3,27.2,Water scarcity signal (>20%),2208,2208,100.0,4238.826680821944,12929.670094000001,17168.496778649856
+Paris,France,3.19,Estimated,Q3,9.0,Below 20% reference level,2208,2208,100.0,4145.09059671735,14477.363730000001,18622.454104465
+Sofia,Bulgaria,0.85,Reported,Q3,2.3,Below 20% reference level,2208,2208,100.0,4152.235313805978,10872.217305,15024.452567014137
+Vienna,Austria,1.71,Reported,Q1,2.8,Below 20% reference level,2160,1699,78.6574074074074,2668.1269557601927,36948.12138,32144.73158623047

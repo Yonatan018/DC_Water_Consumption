@@ -1,0 +1,10 @@
+﻿city,country,annual_wei_2023_pct,annual_source,annual_observation_status,peak_seasonal_wei_2023_pct,peak_quarter,seasonal_source,geographical_level
+Amsterdam,Netherlands,2.75,Eurostat,Reported,4.1,Q3,EEA,Country
+Brussels,Belgium,3.42,Eurostat,Reported,5.3,Q3,EEA,Country
+Dublin,Ireland,0.99,Eurostat,Reported,1.3,Q2,EEA,Country
+Frankfurt,Germany,3.35,Eurostat,Reported,4.1,Q3,EEA,Country
+Helsinki,Finland,0.50,Eurostat,Reported,0.8,Q1,EEA,Country
+Milan,Italy,10.02,Eurostat,Reported,27.2,Q3,EEA,Country
+Paris,France,3.19,Eurostat,Estimated,9.0,Q3,EEA,Country
+Sofia,Bulgaria,0.85,Eurostat,Reported,2.3,Q3,EEA,Country
+Vienna,Austria,1.71,Eurostat,Reported,2.8,Q1,EEA,Country
