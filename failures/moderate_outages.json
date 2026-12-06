@@ -1,0 +1,8 @@
+{
+  "type": "inline-trace",
+  "repeat": true,
+  "startPoint": 0.0,
+  "failures": [
+    { "interval": "168 hours", "duration": "4 hours", "intensity": 0.25 }
+  ]
+}

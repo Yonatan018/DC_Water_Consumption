@@ -1,0 +1,25 @@
+experiment,scenario_id,scenario_label,region,total_E_IT_kwh,completed_tasks,terminated_tasks,completion_rate_pct,w_direct_l,w_indirect_l,w_total_l,indirect_share_pct,liters_per_task,w_scarcity
+dc-water-5yr-workloads,0,scenario_0,France (Nuclear-heavy),50296.24,5481,0,100.0,226525.81,163462.75,389988.56,41.91,71.1528,467986.3
+dc-water-5yr-workloads,0,scenario_0,California (Hot/Scarce),50296.24,5481,0,100.0,304350.2,69157.33,373507.53,18.52,68.1459,1.5687316e+06
+dc-water-5yr-workloads,0,scenario_0,Netherlands (Wind/Gas),50296.24,5481,0,100.0,211684.72,53439.75,265124.5,20.16,48.3716,265124.5
+dc-water-5yr-workloads,1,scenario_1,France (Nuclear-heavy),144305.8,14616,0,100.0,649929.1,468993.8,1.118923e+06,41.91,76.5547,1.3427076e+06
+dc-water-5yr-workloads,1,scenario_1,California (Hot/Scarce),144305.8,14616,0,100.0,873216.4,198420.5,1.0716369e+06,18.52,73.3194,4.5008745e+06
+dc-water-5yr-workloads,1,scenario_1,Netherlands (Wind/Gas),144305.8,14616,0,100.0,607348.3,153324.92,760673.25,20.16,52.0439,760673.25
+dc-water-5yr-workloads,2,scenario_2,France (Nuclear-heavy),84818.19,65772,0,100.0,382006.88,275659.1,657665.94,41.91,9.9992,789199.2
+dc-water-5yr-workloads,2,scenario_2,California (Hot/Scarce),84818.19,65772,0,100.0,513247.8,116625.0,629872.8,18.52,9.5766,2.6454655e+06
+dc-water-5yr-workloads,2,scenario_2,Netherlands (Wind/Gas),84818.19,65772,0,100.0,356979.28,90119.33,447098.62,20.16,6.7977,447098.62
+dc-water-5yr-workloads,3,scenario_3,France (Nuclear-heavy),138185.08,2436,0,100.0,622362.4,449101.53,1.0714639e+06,41.91,439.8456,1.2857568e+06
+dc-water-5yr-workloads,3,scenario_3,California (Hot/Scarce),138185.08,2436,0,100.0,836179.06,190004.45,1.0261835e+06,18.52,421.2576,4.309971e+06
+dc-water-5yr-workloads,3,scenario_3,Netherlands (Wind/Gas),138185.08,2436,0,100.0,581587.6,146821.64,728409.25,20.16,299.0186,728409.25
+dc-water-5yr-workloads,4,scenario_4,France (Nuclear-heavy),72970.76,5481,0,100.0,328648.06,237154.95,565803.0,41.91,103.2299,678963.6
+dc-water-5yr-workloads,4,scenario_4,California (Hot/Scarce),72970.76,5481,0,100.0,441557.2,100334.79,541892.0,18.52,98.8674,2.2759462e+06
+dc-water-5yr-workloads,4,scenario_4,Netherlands (Wind/Gas),72970.76,5481,0,100.0,307116.3,77531.43,384647.75,20.16,70.1784,384647.75
+dc-water-5yr-workloads,5,scenario_5,France (Nuclear-heavy),158591.69,14616,0,100.0,714270.3,515422.9,1.2296932e+06,41.91,84.1334,1.475632e+06
+dc-water-5yr-workloads,5,scenario_5,California (Hot/Scarce),158591.69,14616,0,100.0,959662.4,218063.56,1.177726e+06,18.52,80.5779,4.946449e+06
+dc-water-5yr-workloads,5,scenario_5,Netherlands (Wind/Gas),158591.69,14616,0,100.0,667474.1,168503.66,835977.75,20.16,57.1961,835977.75
+dc-water-5yr-workloads,6,scenario_6,France (Nuclear-heavy),114619.94,65772,0,100.0,516229.03,372514.8,888743.8,41.91,13.5125,1.0664926e+06
+dc-water-5yr-workloads,6,scenario_6,California (Hot/Scarce),114619.94,65772,0,100.0,693582.75,157602.42,851185.2,18.52,12.9415,3.5749775e+06
+dc-water-5yr-workloads,6,scenario_6,Netherlands (Wind/Gas),114619.94,65772,0,100.0,482407.7,121783.7,604191.4,20.16,9.1861,604191.4
+dc-water-5yr-workloads,7,scenario_7,France (Nuclear-heavy),155030.62,2436,0,100.0,698231.8,503849.47,1.2020814e+06,41.91,493.4652,1.4424978e+06
+dc-water-5yr-workloads,7,scenario_7,California (Hot/Scarce),155030.62,2436,0,100.0,938113.94,213167.1,1.151281e+06,18.52,472.6112,4.83538e+06
+dc-water-5yr-workloads,7,scenario_7,Netherlands (Wind/Gas),155030.62,2436,0,100.0,652486.5,164720.03,817206.5,20.16,335.4706,817206.5

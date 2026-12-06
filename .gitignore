@@ -1,9 +1,21 @@
 .DS_Store
 __pycache__/
 *.pyc
+<<<<<<< HEAD
 .venv/
 venv/
 .idea/
 build/
 .gradle/
 output-generator-test/
+=======
+venv/
+.venv/
+output/
+outputs/
+traces/
+
+build/
+output/
+traces/
+>>>>>>> 3720159b3bf6c22d3eb3ac874da50e8793533f78

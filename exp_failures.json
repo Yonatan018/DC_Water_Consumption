@@ -1,0 +1,45 @@
+{
+  "name": "dc-water-5yr-failures",
+  "topologies": [
+    { "importFrom": "topologies/dc_linear.json" },
+    { "importFrom": "topologies/dc_sqrt.json" }
+  ],
+  "workloads": [
+    { "importFrom": "workloads/5yr-high-intensity.json" },
+    { "importFrom": "workloads/5yr-large-long.json" }
+  ],
+  "allocationPolicies": [
+    { "type": "prefab", "prefabName": "ProvisionedCpuGpuCores" },
+    { "type": "prefab", "prefabName": "ProvisionedCpuGpuCoresInv" }
+  ],
+  "failureModels": [
+    { "type": "none" },
+    { "importFrom": "failures/realistic_5yr_mixed.json" },
+    { "importFrom": "failures/frequent_minor_bursts.json" },
+    { "importFrom": "failures/rare_severe_outages.json" }
+  ],
+  "checkpointModels": [
+    null,
+    {
+      "interval": "4 hours",
+      "duration": "10 minutes",
+      "intervalScaling": 1.0
+    },
+    {
+      "interval": "12 hours",
+      "duration": "10 minutes",
+      "intervalScaling": 1.0
+    },
+    {
+      "interval": "6 hours",
+      "duration": "10 minutes",
+      "intervalScaling": 1.5
+    }
+  ],
+  "maxNumFailures": [1, 3, 5, 10],
+  "exportModels": [
+    { "importFrom": "exports/daily_water.json" }
+  ],
+  "runs": 3,
+  "initialSeed": 0
+}

@@ -1,0 +1,36 @@
+EUROPEAN CLIMATE ASSESSMENT & DATASET (ECA&D), file created on 03-12-2026
+THESE DATA CAN BE USED FREELY PROVIDED THAT THE FOLLOWING SOURCE IS ACKNOWLEDGED:
+
+Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface
+air temperature and precipitation series for the European Climate Assessment.
+Int. J. of Climatol., 22, 1441-1453.
+Data and metadata available at http://www.ecad.eu
+
+FILE FORMAT (MISSING VALUE CODE IS -9999):
+
+ 01- 05 STAID  : Station identifier
+ 07- 12 SOUID  : Source identifier
+ 14- 53 SOUNAME: Source name
+ 55- 56 CN     : Country code (ISO3116 country codes)
+ 58- 66 LAT    : Latitude in degrees:minutes:seconds (+: North, -: South)
+ 68- 77 LON    : Longitude in degrees:minutes:seconds (+: East, -: West)
+ 79- 82 HGTH   : Station elevation in meters
+ 84- 87 ELEI   : Element identifier (see website at Daily Data > Data dictionary > Elements)
+ 89- 96 BEGIN  : Begin date YYYYMMDD
+ 98-105 END    : End date YYYYMMDD
+107-111 PARID  : Participant identifier
+113-163 PARNAME: Participant name
+
+STAID, SOUID,SOUNAME                                 ,CN,      LAT,       LON,HGHT,ELEI,   BEGIN,     END,PARID,PARNAME
+
+  230,101002,MADRID RETIRO                           ,ES,+40:24:43,-003:40:41, 667, HU1,19200101,20261031,   31,Roser Botey Fullat                                
+  230,155763,MADRID  CUATRO VIENTOS                  ,ES,+40:22:32,-003:47:10, 690, HU1,19510101,20261031,   31,Roser Botey Fullat                                
+  230,269685,MADRID  CIUDAD UNIVERSITARIA            ,ES,+40:27:06,-003:43:27, 664, HU1,19720924,20261031,   31,Roser Botey Fullat                                
+27231,101002,MADRID RETIRO                           ,ES,+40:24:43,-003:40:41, 667, HU1,19200101,20261031,   31,Roser Botey Fullat                                
+27231,269685,MADRID  CIUDAD UNIVERSITARIA            ,ES,+40:27:06,-003:43:27, 664, HU1,19720924,20261031,   31,Roser Botey Fullat                                
+27231,269697,POZUELO DE ALARCON                      ,ES,+40:26:54,-003:48:48, 665, HU1,20080411,20261031,   31,Roser Botey Fullat                                
+27231,908222,MADRID - RETIRO                         ,ES,+40:25:00,-003:41:00, 667, HU6,20170712,20260930,     ,                    
+27232,101002,MADRID RETIRO                           ,ES,+40:24:43,-003:40:41, 667, HU1,19200101,20261031,   31,Roser Botey Fullat                                
+27232,269685,MADRID  CIUDAD UNIVERSITARIA            ,ES,+40:27:06,-003:43:27, 664, HU1,19720924,20261031,   31,Roser Botey Fullat                                
+27232,269697,POZUELO DE ALARCON                      ,ES,+40:26:54,-003:48:48, 665, HU1,20080411,20261031,   31,Roser Botey Fullat                                
+27232,908222,MADRID - RETIRO                         ,ES,+40:25:00,-003:41:00, 667, HU6,20170712,20260930,     ,                    

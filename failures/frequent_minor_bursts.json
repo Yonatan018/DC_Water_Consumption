@@ -1,0 +1,12 @@
+{
+  "type": "inline-trace",
+  "repeat": true,
+  "startPoint": 0.0,
+  "failures": [
+    { "interval": "168 hours", "duration": "30 minutes", "intensity": 0.25 },
+    { "interval": "336 hours", "duration": "90 minutes", "intensity": 0.25 },
+    { "interval": "240 hours", "duration": "3 hours",    "intensity": 0.50 },
+    { "interval": "24 hours",  "duration": "1 hours",    "intensity": 0.25 },
+    { "interval": "504 hours", "duration": "4 hours",    "intensity": 0.50 }
+  ]
+}

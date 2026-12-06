@@ -1,0 +1,7 @@
+scenario,region,total_E_IT_kwh,completed_tasks,w_direct_l,w_indirect_l,w_total_l,indirect_share_pct,liters_per_task,w_scarcity
+DC-linear,France (Nuclear-heavy),60344.0,5615,271779.25,196118.0,467897.25,41.91,83.3299,561476.75
+DC-linear,California (Hot/Scarce),60344.0,5615,365150.75,82973.01,448123.75,18.52,79.8083,1.8821196e+06
+DC-linear,Netherlands (Wind/Gas),60344.0,5615,253973.34,64115.5,318088.84,20.16,56.6498,318088.84
+DC-sqrt,France (Nuclear-heavy),84932.96,5615,382523.8,276032.1,658555.94,41.91,117.2851,790267.1
+DC-sqrt,California (Hot/Scarce),84932.96,5615,513942.38,116782.83,630725.1,18.52,112.3286,2.6490455e+06
+DC-sqrt,Netherlands (Wind/Gas),84932.96,5615,357462.38,90241.28,447703.62,20.16,79.7335,447703.62

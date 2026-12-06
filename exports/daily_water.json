@@ -1,0 +1,25 @@
+{
+  "exportInterval": "24 hours",
+  "printFrequency": 365,
+  "filesToExport": ["host", "service", "powerSource", "cluster", "datacenter"],
+  "columns": {
+    "host": {
+      "type": "only",
+      "columns": [
+        "tasks_running",
+        "cpu_demand",
+        "cpu_usage",
+        "cpu_utilization",
+        "gpu_usage",
+        "power_draw",
+        "energy_usage",
+        "uptime",
+        "downtime"
+      ]
+    },
+    "service": { "type": "all" },
+    "powerSource": { "type": "all" },
+    "cluster": { "type": "all" },
+    "dataCenter": { "type": "all" }
+  }
+}

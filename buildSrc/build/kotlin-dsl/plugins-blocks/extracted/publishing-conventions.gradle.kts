@@ -1,0 +1,26 @@
+  
+                                      
+  
+                                                                               
+                                                                                
+                                                                               
+                                                                            
+                                                                        
+                                                           
+  
+                                                                                 
+                                                  
+  
+                                                                             
+                                                                           
+                                                                              
+                                                                         
+                                                                                
+                                                                                
+            
+   
+
+plugins {
+    `maven-publish`
+    signing
+}

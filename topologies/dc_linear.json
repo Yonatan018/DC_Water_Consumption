@@ -1,0 +1,34 @@
+{
+  "datacenters": [
+    {
+      "name": "DC-linear",
+      "powerSource": { "name": "regional-grid" },
+      "clusters": [
+        {
+          "name": "C01",
+          "count": 1,
+          "hosts": [
+            {
+              "name": "compute-gpu-node",
+              "count": 4,
+              "cpu": { "coreCount": 96, "coreSpeed": "2.5 GHz", "count": 1 },
+              "memory": { "size": "384 GiB" },
+              "gpu": {
+                "coreCount": 5120,
+                "coreSpeed": "1.5 GHz",
+                "count": 2,
+                "memory": "32 GiB",
+                "memoryBandwidth": "900 GBps",
+                "virtualizationOverhead": { "type": "none" }
+              },
+              "cpuPowerModel": { "type": "linear", "idlePower": "120 W", "maxPower": "400 W" },
+              "gpuPowerModel": { "type": "linear", "idlePower": "50 W", "maxPower": "300 W" },
+              "cpuDistribution": { "type": "maxMinFairness" },
+              "gpuDistribution": { "type": "maxMinFairness" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
