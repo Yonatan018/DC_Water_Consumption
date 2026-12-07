@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 """Multi-city operational water-consumption pipeline entry point."""
 
 from __future__ import annotations
@@ -217,4 +216,3 @@ dc_df[["datetime", "E_IT_kwh", "P_IT_kw", "w_direct_l", "w_indirect_l", "w_total
 )
 
 print(f"Saved outputs to: {results_dir}")
->>>>>>> 3720159b3bf6c22d3eb3ac874da50e8793533f78
