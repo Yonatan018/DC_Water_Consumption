@@ -1,8 +1,0 @@
-{
-  "type": "efficient-trace",
-  "source": { "type": "named", "name": "traces/5yr-overload-oom" },
-  "sampleFraction": 1.0,
-  "submissionTime": "2020-01-01T00:00:00",
-  "deferAll": false,
-  "scalingPolicy": "NoDelay"
-}
