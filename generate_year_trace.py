@@ -928,4 +928,3 @@ print("  - task_metadata.csv")
 print()
 print("All generator validation checks passed.")
 print("=" * 60)
-
