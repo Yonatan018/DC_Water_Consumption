@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
   "name": "dc-water-365d-stress",
   "topologies": [
     {
@@ -80,21 +79,11 @@
       "deferAll": false,
       "scalingPolicy": "NoDelay"
     }
-=======
-  "name": "dc-water-5yr-daily",
-  "topologies": [
-    { "importFrom": "topologies/dc_linear.json" },
-    { "importFrom": "topologies/dc_sqrt.json" }
-  ],
-  "workloads": [
-    { "importFrom": "workloads/five_year_2020_2025.json" }
->>>>>>> 3720159b3bf6c22d3eb3ac874da50e8793533f78
   ],
   "allocationPolicies": [
     { "type": "prefab", "prefabName": "ProvisionedCpuGpuCores" }
   ],
   "exportModels": [
-<<<<<<< HEAD
     {
       "exportInterval": "1 hours",
       "printFrequency": 168,
@@ -124,10 +113,3 @@
   "runs": 1,
   "initialSeed": 0
 }
-=======
-    { "importFrom": "exports/daily_water.json" }
-  ],
-  "runs": 1,
-  "initialSeed": 0
-}
->>>>>>> 3720159b3bf6c22d3eb3ac874da50e8793533f78
