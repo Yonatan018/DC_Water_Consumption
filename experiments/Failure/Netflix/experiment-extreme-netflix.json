@@ -78,50 +78,7 @@
   ],
   "exportModels": [
     {
-      "exportInterval": "1 hours",
-      "printFrequency": 168,
-      "filesToExport": [
-        "host",
-        "service",
-        "powerSource",
-        "cluster",
-        "datacenter",
-        "task"
-      ],
-      "columns": {
-        "host": {
-          "type": "only",
-          "columns": [
-            "tasks_running",
-            "cpu_demand",
-            "cpu_usage",
-            "cpu_utilization",
-            "gpu_usage",
-            "power_draw",
-            "energy_usage",
-            "uptime",
-            "downtime",
-            "host_state",
-            "tasks_error",
-            "tasks_invalid"
-          ]
-        },
-        "service": {
-          "type": "all"
-        },
-        "powerSource": {
-          "type": "all"
-        },
-        "cluster": {
-          "type": "all"
-        },
-        "dataCenter": {
-          "type": "all"
-        },
-        "task": {
-          "type": "all"
-        }
-      }
+      "importFrom": "exp_configs_template/exportModels/exports.json"
     }
   ],
   "runs": 1,
